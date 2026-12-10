@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8"/>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,400;0,600;0,700;0,800;1,400;1,700&display=swap"
+rel="stylesheet">
+
+
+<!-- Nuestro css va al ultimo link antes de title-->
+        <link rel="stylesheet" href="./css/styles.css" />
+        <title>Mi tienda Sr. Thompsom</title>
+    </head>
+    <body>
+        <header>
+            <div class="div-logo"><a href="./index.html">Logo</a></div>
+            
+            <nav class="header-nav">
+                <ul>
+                    <!-- 👉 AAgrega un link al carrito, con un ID para el contador -->
+                    <li><a href="./index.html">Inicio</a></li>
+                    <li><a href="./pages/contacto.html">Contacto</a></li>
+                    <li><a href="./pages/carrito.html" class="carrito-icono">🛒<span id="contador-carrito"></span></a></li>
+                </ul>
+            </nav>
+        </header>
+        <main>
+            <section class="inicio">
+                <h1>Bienvenid@s a la Tienda oficial de Sr Thompsom</h1>
+                <p class="parrafo">Hola amiguer@s perrunos, queriamos contarte que estamos felices y orgullosos de contar con nuestro sitio en donde podras encontrar una amplia variedad de productos y servicios para nuestros amigos perrrunos.</p>
+
+            </section>
+
+            <section>
+                <h2 class="titulo-productos text-secondary">Nuestros servicios</h2>
+
+                <!-- 👉 Agrega un ID al div, ahora lo necesitamos -->
+                <div id="contenedor-tarjetas" class="contenedor-tarjetas">
+                    <!-- <article class="card text-dark">
+                        <img src="./img/manada.jpg" alt="imagenes de perros"  />
+                        <h3>-Paseo en manadas</h3>
+                        <p>$6000.</p>
+                        <button class="btn bg-secondary text-dark">Agregar al carrito</button>
+                    </article>
+
+                    <article class="card text-dark">
+                        <img src="./img/guarderia.jpg" alt="imagenes de perros"  />
+                        <h3>-Guarderia</h3>
+                        <p>$12000.</p>
+                        <button class="btn bg-secondary text-dark">Agregar al carrito</button>
+                    </article>
+
+                    <article class="card text-dark">
+                        <img src="./img/Pension.jpg" alt="imagenes de perros" />
+                        <h3>-Pension </h3>
+                        <p>$15000.</p>
+                        <button class="btn bg-secondary text-dark">Agregar al carrito</button>
+                    </article>
+
+                    <article class="card text-dark">
+                        <img src="./img/individual.jpg" alt="imagen perrito" />
+                        <h3>-Paseo individual</h3>
+                        <p>$9000.</p>
+                        <button class="btn bg-secondary text-dark">Agregar al carrito</button>
+                    </article>
+                -->
+                </div>
+            </section>
+        </main>
+        <footer>
+            <p>Sitio creado por juan en Talento Tech.</p>
+            <nav>
+                <ul class="footer-list">
+                    <li><img src="./img/whatsapp.png" alt="logo whatssap" /></li>
+                    <li><img src="./img/instagram.png" alt="logo instagram" /></li>
+                </ul>
+            </nav>
+        </footer>
+
+        <!-- 👉 Agregar type module y enlace al index.js-->
+
+        <script src="./js/index.js" type="module"></script>
+    </body>
+</html>

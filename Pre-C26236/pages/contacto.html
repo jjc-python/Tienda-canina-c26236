@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,400;0,600;0,700;0,800;1,400;1,700&display=swap"
+rel="stylesheet">
+
+
+        <link rel="stylesheet" href="../css/styles.css" />
+        <title>Mi tienda Sr. Thompsom</title>
+    </head>
+    <body>
+        <header>
+            <div class="div-logo"><a href="../index.html">Logo</a> </div>
+            
+            <nav class="header-nav">
+                <ul>
+                    <li><a href="../index.html">Inicio</a></li>
+                    <li><a href="./contacto.html">Contacto</a></li>
+                    <li>
+                        <a href="./carrito.html" class="carrito-icono">🛒<span id="contador-carrito"></span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>  
+        </header>
+   
+        <main>
+            <h2>Contacto</h2>
+            <section class="contacto">
+                <h1 class="titulo-contacto text-secondary">Contacto</h1>
+                <form class="form-contacto"  action="" method="POST">
+                    <div class="group-input">
+                        <label for="email">Tu e-mail: </label>
+                        <input id="email" name="email" />
+                    </div>
+
+                    <div class="group-input">
+                        <label for="mensaje">Dejanos tus mensajes: </label>
+                        <textarea id="mensaje" name="mensaje"></textarea>
+                    </div>
+
+                    <button class="btn bg-secondary text-dark" type="submit">send</button>
+                </form>
+            </section>
+        </main>
+          <footer>
+            <p>Sitio creado por juan en Talento Tech.</p>
+            <nav>
+                <ul class="footer-list">
+                    <li><img src="../img/whatsapp.png" alt="logo whatssap" /></li>
+                    <li><img src="../img/instagram.png" alt="logo instagram" /></li>
+                </ul>
+            </nav>
+          </footer>
+          <script src="../js/contacto.js" type="module"></script>         
+    </body>  
+</html>

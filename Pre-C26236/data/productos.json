@@ -1,0 +1,30 @@
+[
+    {  
+        "id": "1",
+        "nombre": "Producto 1",
+        "precio": 6000,
+        "img": "img/manada.jpg"
+    },
+
+    {
+        "id": "2",
+        "nombre": "producto 2",
+        "precio": 12000,
+        "img": "img/guarderia.jpg"
+    },
+
+    {
+        "id": "3",
+        "nombre": "Producto 3",
+        "precio": 15000,
+        "img": "img/Pension.jpg"
+    },
+
+    {
+        "id": "4",
+        "nombre": "Producto 4",
+        "precio": 9000,
+        "img": "img/individual.jpg"
+    }
+
+]
